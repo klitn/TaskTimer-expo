@@ -1,20 +1,5 @@
 # 🍅 Pomodoro Timer - Ứng dụng quản lý thời gian làm việc
 
-<div align="center">
-
-![Pomodoro Timer](./assets/icon.png)
-
-**Ứng dụng Pomodoro Timer giúp bạn tăng năng suất làm việc với phương pháp Pomodoro**
-
-[![Expo](https://img.shields.io/badge/Expo-SDK%2054-blue.svg)](https://expo.dev/)
-[![React Native](https://img.shields.io/badge/React%20Native-0.81.4-61dafb.svg)](https://reactnative.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9.2-blue.svg)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-
-</div>
-
----
-
 ## Giới thiệu
 
 **Pomodoro Timer** là một ứng dụng di động được xây dựng bằng React Native và Expo, giúp bạn quản lý thời gian làm việc hiệu quả theo phương pháp Pomodoro. Ứng dụng hỗ trợ:
@@ -67,7 +52,7 @@
 
 ---
 
-## 📱 Screenshots
+## Screenshots
 
 ### Màn hình Timer - Work Time
 <img src="./assets/screens/worktime.jpg" width="250" alt="Work Time Screen">
